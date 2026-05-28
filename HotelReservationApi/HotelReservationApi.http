@@ -1,0 +1,21 @@
+@HotelReservationApi_HostAddress = http://localhost:5062
+
+GET {{HotelReservationApi_HostAddress}}/api/rooms
+Accept: application/json
+
+###
+
+GET {{HotelReservationApi_HostAddress}}/api/rooms/available?checkInDate=2026-06-01&checkOutDate=2026-06-05
+Accept: application/json
+
+###
+
+POST {{HotelReservationApi_HostAddress}}/api/reservations
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "roomId": 1,
+  "checkInDate": "2026-06-20",
+  "checkOutDate": "2026-06-23"
+}
